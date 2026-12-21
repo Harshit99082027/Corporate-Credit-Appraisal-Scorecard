@@ -1,0 +1,11 @@
+Company,NetDebt_EBITDA_EBITDA_minus20pct,InterestCover_EBIT_minus20pct,Flag
+Sun Pharma,,48.32,Pass
+TCS,-0.47,66.48,Pass
+Hindustan Unilever,,80.4,Pass
+Maruti Suzuki,-0.57,80.24,Pass
+Reliance Industries,0.8,4.44,Pass
+Larsen & Toubro,3.02,5.35,Pass
+Bharti Airtel,1.65,,Pass
+UltraTech Cement,1.66,,Pass
+Tata Steel,4.0,2.5,Pass
+Vodafone Idea,24.45,0.62,Breach >4x leverage

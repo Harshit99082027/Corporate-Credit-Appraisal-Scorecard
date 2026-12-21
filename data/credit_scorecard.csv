@@ -1,0 +1,11 @@
+Company,Sector,Revenue_RsCr_FY25,EBITDA_RsCr,EBITDA_margin_%,NetDebt_RsCr,NetDebt_EBITDA_x,Debt_Equity_x,InterestCover_x,CurrentRatio_x,PAT_margin_%,Source_note,Score_100,Recommendation
+Sun Pharma,Pharma,52578,14594,27.8,,,0.03,60.4,2.89,20.9,Sun Pharma FY25 consolidated; EBITDA ex other income,98,GO
+TCS,IT Services,255324,,,,-0.47,0.1,83.1,2.32,19.0,"TCS FY25; net cash, debt/EBITDA 0.14, current 2.32",95,GO
+Hindustan Unilever,FMCG,61469,,,,,0.0,100.5,1.3,17.3,HUL standalone disclosed ratios FY25,89,GO
+Maruti Suzuki,Auto,152913,25179,16.5,-8891,-0.57,0.0,100.3,0.97,9.2,Maruti FY25 consolidated compiled; net cash,87,GO
+Reliance Industries,Energy/Retail/Telecom,1071174,183422,17.1,117083,0.64,0.41,5.55,1.1,7.6,RIL FY25 media release/annual report; ratios third-party compiled from filings,79,GO
+Larsen & Toubro,Infra/EPC,255734,30560,11.9,63233,2.42,1.12,6.69,1.22,6.9,"L&T FY25 filed; ratios compiled, incl financial services debt so leverage overstated vs core",66,GO WITH CONDITIONS
+Bharti Airtel,Telecom,172985,98436,56.9,129939,1.32,0.97,,0.38,19.5,"Airtel FY25 filed statements compiled; EBITDA derived, current ratio stockanalysis FY25",65,GO WITH CONDITIONS
+UltraTech Cement,Cement,75955,13302,17.5,18499,1.33,0.31,,,8.0,UltraTech FY25 company baseline; net debt/EBITDA 1.33 company series,65,GO WITH CONDITIONS
+Tata Steel,Steel,218543,25802,11.8,82579,3.2,0.9,3.12,0.9,1.5,Tata Steel Integrated Report FY25 financial highlights (group),46,NO-GO / WATCH
+Vodafone Idea,Telecom,43571,18001,41.3,,19.56,,0.78,0.56,-62.8,"Equitymaster/ET FY25 consolidated; net debt/EBITDA stockanalysis incl leases, negative equity",15,NO-GO / WATCH
