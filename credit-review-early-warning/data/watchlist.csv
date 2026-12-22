@@ -1,0 +1,4 @@
+tier,clients,share,default_rate,default_rate_rest,recall
+RED,3130,0.1043,0.6955,0.1659,0.3281
+AMBER,3383,0.1128,0.3373,0.2064,0.1719
+RED+AMBER,6513,0.2171,0.5094,0.1413,0.5
