@@ -1,0 +1,2 @@
+# Fixed Income Duration and Spread Decomposition
+Simulated portfolio (rates/IG/HY/EM/securitised), Python/NumPy. Shock: +100bp rates with sector spread widening. Finding: rate loss -5.46% and spread loss -3.30% overwhelm 5.24% carry for a -3.52% net; spreads are 37.7% of total losses despite lower spread duration. Insight: duration alone understates credit-heavy risk, and 96bp is the carry breakeven rise, so positioning must budget spread duration separately from rate duration. Run: `python3 analysis.py`

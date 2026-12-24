@@ -1,0 +1,2 @@
+# Equity Earnings Revision Signal Decay
+Simulated data (240 stocks, seed 42), Python/NumPy. Finding: top-vs-bottom revision-quintile spread widens from 1.67% at 1 month to 2.62% at 3 months and 4.00% at 6 months, yet the top quintile 3-month hit rate is only 54.2%. Insight: revisions carry information that diffuses slowly, but a single signal is barely better than a coin flip stock by stock, so fundamental research must confirm why estimates moved before sizing positions. Run: `python3 analysis.py`

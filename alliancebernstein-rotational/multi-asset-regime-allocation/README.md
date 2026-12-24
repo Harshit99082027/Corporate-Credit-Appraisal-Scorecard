@@ -1,0 +1,2 @@
+# Multi-Asset Regime Allocation and Correlation Breakdown
+Simulated 180 months (26 stress months, seed 10), Python/NumPy. Finding: equity-bond correlation flips from -0.53 in normal months to +0.75 in stress, so the 60/40 hedge fails exactly when needed; max drawdown -21.5%. Adding 20% commodities (45/35/20) cuts drawdown to -13.9% and volatility 8.1% to 6.8% for 0.7pp annual return. Insight: diversification must be regime-tested, not averaged. Run: `python3 analysis.py`
