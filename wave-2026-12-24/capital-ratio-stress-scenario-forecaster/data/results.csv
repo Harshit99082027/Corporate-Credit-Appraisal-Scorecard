@@ -1,0 +1,4 @@
+scenario,capital_ratio_pct,rwa_bn,capital_bn
+Baseline,13.8,1240,171.1
+Adverse,12.1,1310,158.5
+Severely Adverse,10.4,1395,145.1
