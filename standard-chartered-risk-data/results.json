@@ -1,0 +1,33 @@
+{
+ "p1": {
+  "rows_raw": 25850,
+  "unique_alerts": 24000,
+  "dup_rows": 1850,
+  "missing_entity": 1240,
+  "missing_pct": 4.8,
+  "confirmed_total": 1384,
+  "top1000_raw_precision": 18.8,
+  "top1000_clean_precision": 18.6,
+  "dup_in_top1000_raw": 65,
+  "capture_clean_top1000": 13.4
+ },
+ "p2": {
+  "obs": 2160,
+  "exceptions": 63,
+  "exception_pct": 2.9,
+  "stale_share_of_exceptions": 23.8,
+  "top3_kpi_share": 38.1,
+  "kpis_with_exceptions": 11,
+  "true_exceptions": 48
+ },
+ "p3": {
+  "entities": 8500,
+  "ready_pct": 46.1,
+  "not_ready": 4582,
+  "exposure_not_ready_share": 54.1,
+  "top_decile_exposure_share_of_notready": 44.4,
+  "ownership_missing_pct": 21.5,
+  "lei_missing_pct": 18.3,
+  "one_field_only_share": 73.5
+ }
+}
