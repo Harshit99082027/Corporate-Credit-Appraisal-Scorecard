@@ -1,0 +1,22 @@
+{
+  "data": "simulated student-term records",
+  "records": 32450,
+  "institutions": 24,
+  "programmes": 6,
+  "terms": 6,
+  "overall_collection_pct": 77.6,
+  "bottom_quartile_institution_collection_pct": 69.5,
+  "top_quartile_institution_collection_pct": 83.5,
+  "overdue_share_from_bottom_6_institutions_pct": 34.1,
+  "programme_collection_pct": {
+    "BTech": 77.3,
+    "MBA": 77.9,
+    "BCom": 77.3,
+    "BSc": 77.4,
+    "MCA": 77.7,
+    "BBA": 77.6
+  },
+  "worst_programme": "BTech",
+  "best_programme": "MBA",
+  "programme_gap_pp": 0.6
+}

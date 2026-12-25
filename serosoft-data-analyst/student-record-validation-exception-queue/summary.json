@@ -1,0 +1,26 @@
+{
+  "data": "simulated student records",
+  "records": 48000,
+  "validation_rules": 8,
+  "records_with_at_least_one_error_pct": 9.8,
+  "total_exceptions": 4913,
+  "top_3_rules_share_of_exceptions_pct": 63.4,
+  "top_3_rules": [
+    "invalid_email_format",
+    "missing_contact",
+    "fee_mismatch"
+  ],
+  "auto_fixable_share_pct": 47.3,
+  "residual_exception_queue": 2588,
+  "residual_queue_pct_of_records": 5.4,
+  "exceptions_by_rule": {
+    "invalid_email_format": 1269,
+    "missing_contact": 1056,
+    "fee_mismatch": 792,
+    "invalid_programme_code": 537,
+    "term_status_conflict": 420,
+    "duplicate_student_id": 372,
+    "orphan_institution_id": 278,
+    "admission_before_dob_plus_15y": 189
+  }
+}

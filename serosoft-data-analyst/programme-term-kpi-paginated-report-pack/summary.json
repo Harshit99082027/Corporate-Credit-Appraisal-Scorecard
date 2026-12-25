@@ -1,0 +1,46 @@
+{
+  "data": "simulated programme-term KPI panel",
+  "programmes": 12,
+  "terms": 12,
+  "institutions": 24,
+  "programmes_enrolment_up_over_10pct_but_collection_down_over_3pp": 4,
+  "divergent_programmes": [
+    "PROG07",
+    "PROG09",
+    "PROG10",
+    "PROG12"
+  ],
+  "enrolment_change_pct_by_programme": {
+    "PROG01": 11.5,
+    "PROG02": 16.0,
+    "PROG03": -10.5,
+    "PROG04": -3.3,
+    "PROG05": -13.1,
+    "PROG06": 28.5,
+    "PROG07": 23.6,
+    "PROG08": 45.7,
+    "PROG09": 52.4,
+    "PROG10": 30.2,
+    "PROG11": -3.4,
+    "PROG12": 49.4
+  },
+  "collection_change_pp_by_programme": {
+    "PROG01": -3.0,
+    "PROG02": -1.8,
+    "PROG03": -5.7,
+    "PROG04": -8.7,
+    "PROG05": 6.7,
+    "PROG06": -1.0,
+    "PROG07": -6.4,
+    "PROG08": -0.6,
+    "PROG09": -3.6,
+    "PROG10": -9.6,
+    "PROG11": 5.4,
+    "PROG12": -11.7
+  },
+  "paginated_sections": 288,
+  "report_rows": 3456,
+  "rows_per_page": 40,
+  "paginated_pages": 87,
+  "exception_sections_for_divergent_programmes": 96
+}
