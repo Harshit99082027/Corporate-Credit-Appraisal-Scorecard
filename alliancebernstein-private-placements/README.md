@@ -1,0 +1,2 @@
+# Private Placements Credit Analysis (simulated data)
+Three simulated studies: covenant headroom stress (median headroom 24.2%, 29.2% of issuers under 15%, 40.8% breach at -20% EBITDA), private illiquidity premium (median 66bp, IQR 48-83bp), and portfolio surveillance downgrade flags (captures 50.0% of downgrades at 32.1% precision). Run private_placements_analysis.py to reproduce. Simulated data only, not investment advice.
