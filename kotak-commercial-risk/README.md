@@ -1,0 +1,5 @@
+# Commercial Banking Portfolio Risk Analytics (Simulated)
+Simulated data, fixed seed 281754. Run `python3 kotak_risk_analysis.py` (NumPy only).
+1. Micro-segment monitoring: 60,000 loans, overall bad rate 4.15%. Two riskiest segments are 16.0% of loans but 44.9% of bads; bad rates 10.3% and 13.8% vs 1.5% in safest. Insight: portfolio averages hide concentration; policy action belongs in micro-segments.
+2. Delinquency transitions: 55.0% of 30-DPD accounts cure next month, but 61.1% of 60-DPD roll to 90+. Insight: collections value collapses after 60 DPD; early treatment beats late recovery. Driver forecast (volume x roll rate) MAPE 2.9% vs 3.0% trend, bias +1.1% vs -3.0%.
+3. PAPQ offer validation: 80,000 customers, cutoff 620 offers 66.7%, take-up 46.8%, bad rate among takers 3.8%, profit Rs4,188 per offered. Raising cutoff to 660 lifts profit per offered to Rs4,843 and cuts taker bad rate to 2.9%, but total profit falls Rs22.3cr to Rs17.2cr. Insight: judge PAPQ on total risk-adjusted profit, not bad rate alone.
