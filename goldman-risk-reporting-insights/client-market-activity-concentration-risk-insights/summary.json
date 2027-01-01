@@ -1,0 +1,23 @@
+{
+  "simulated": true,
+  "seed": 420191669,
+  "raw_rows": 392,
+  "clean_rows": 370,
+  "data_quality_exceptions": 22,
+  "clients": 119,
+  "sectors": 6,
+  "total_exposure_usd_m": 13564.2,
+  "top10_client_share_pct": 23.3,
+  "top20_client_share_pct": 37.5,
+  "client_hhi": 137,
+  "largest_sector": "Credit",
+  "largest_sector_share_pct": 20.2,
+  "sector_shares_pct": {
+    "Commodities": 18.6,
+    "Credit": 20.2,
+    "Equities": 14.8,
+    "FX": 14.3,
+    "Prime": 17.1,
+    "Rates": 14.9
+  }
+}

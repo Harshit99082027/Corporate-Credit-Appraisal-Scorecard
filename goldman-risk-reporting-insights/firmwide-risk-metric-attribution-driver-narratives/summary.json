@@ -1,0 +1,91 @@
+{
+  "simulated": true,
+  "seed": 191669,
+  "days": 90,
+  "domains": [
+    "Market",
+    "Credit",
+    "Liquidity",
+    "Operational",
+    "Counterparty"
+  ],
+  "drivers": [
+    "positional",
+    "market",
+    "client activity",
+    "model/method",
+    "data correction"
+  ],
+  "observations": 450,
+  "limit_breach_days": 5,
+  "latest": {
+    "Market": {
+      "metric_usd_m": 450.7,
+      "change_vs_prior20_usd_m": -2.5,
+      "change_pct": -0.6,
+      "driver_shares_pct": {
+        "positional": 6.6,
+        "market": 2.9,
+        "client activity": 34.0,
+        "model/method": 14.5,
+        "data correction": 42.0
+      },
+      "top_driver": "data correction"
+    },
+    "Credit": {
+      "metric_usd_m": 289.3,
+      "change_vs_prior20_usd_m": -21.8,
+      "change_pct": -7.0,
+      "driver_shares_pct": {
+        "positional": 3.6,
+        "market": 30.0,
+        "client activity": 30.0,
+        "model/method": 26.6,
+        "data correction": 9.8
+      },
+      "top_driver": "market"
+    },
+    "Liquidity": {
+      "metric_usd_m": 177.2,
+      "change_vs_prior20_usd_m": -5.6,
+      "change_pct": -3.0,
+      "driver_shares_pct": {
+        "positional": 2.2,
+        "market": 45.2,
+        "client activity": 6.1,
+        "model/method": 26.5,
+        "data correction": 20.0
+      },
+      "top_driver": "market"
+    },
+    "Operational": {
+      "metric_usd_m": 92.7,
+      "change_vs_prior20_usd_m": -2.2,
+      "change_pct": -2.3,
+      "driver_shares_pct": {
+        "positional": 13.1,
+        "market": 35.9,
+        "client activity": 39.8,
+        "model/method": 7.2,
+        "data correction": 4.2
+      },
+      "top_driver": "client activity"
+    },
+    "Counterparty": {
+      "metric_usd_m": 282.5,
+      "change_vs_prior20_usd_m": 20.6,
+      "change_pct": 7.9,
+      "driver_shares_pct": {
+        "positional": 24.3,
+        "market": 19.9,
+        "client activity": 34.8,
+        "model/method": 0.2,
+        "data correction": 20.7
+      },
+      "top_driver": "client activity"
+    }
+  },
+  "market_change_pct": -0.6,
+  "market_top_driver": "data correction",
+  "market_top_driver_share_pct": 42.0
+}
