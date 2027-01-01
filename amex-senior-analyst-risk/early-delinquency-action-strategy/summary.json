@@ -1,0 +1,141 @@
+{
+  "n_accounts": 5000,
+  "segments": {
+    "low_balance_recent_payer": {
+      "n": 1659,
+      "avg_balance_inr": 17880,
+      "base_cure_pct": 72.0,
+      "treatments": {
+        "digital_nudge": {
+          "cost_inr": 12,
+          "cure_lift_pp": 3.0,
+          "avoided_loss_per_acct_inr": 162.2,
+          "net_value_per_acct_inr": 150.2
+        },
+        "agent_call": {
+          "cost_inr": 180,
+          "cure_lift_pp": 4.5,
+          "avoided_loss_per_acct_inr": 243.3,
+          "net_value_per_acct_inr": 63.3
+        },
+        "payment_plan_offer": {
+          "cost_inr": 320,
+          "cure_lift_pp": 7.0,
+          "avoided_loss_per_acct_inr": 378.5,
+          "net_value_per_acct_inr": 58.5
+        },
+        "line_freeze_plus_call": {
+          "cost_inr": 210,
+          "cure_lift_pp": 5.5,
+          "avoided_loss_per_acct_inr": 297.4,
+          "net_value_per_acct_inr": 87.4
+        }
+      },
+      "best_treatment": "digital_nudge",
+      "best_net_per_acct_inr": 150.2
+    },
+    "high_util_stressed": {
+      "n": 1152,
+      "avg_balance_inr": 94393,
+      "base_cure_pct": 38.0,
+      "treatments": {
+        "digital_nudge": {
+          "cost_inr": 12,
+          "cure_lift_pp": 3.0,
+          "avoided_loss_per_acct_inr": 856.3,
+          "net_value_per_acct_inr": 844.3
+        },
+        "agent_call": {
+          "cost_inr": 180,
+          "cure_lift_pp": 9.0,
+          "avoided_loss_per_acct_inr": 2569.0,
+          "net_value_per_acct_inr": 2389.0
+        },
+        "payment_plan_offer": {
+          "cost_inr": 320,
+          "cure_lift_pp": 18.0,
+          "avoided_loss_per_acct_inr": 5138.0,
+          "net_value_per_acct_inr": 4818.0
+        },
+        "line_freeze_plus_call": {
+          "cost_inr": 210,
+          "cure_lift_pp": 11.0,
+          "avoided_loss_per_acct_inr": 3139.9,
+          "net_value_per_acct_inr": 2929.9
+        }
+      },
+      "best_treatment": "payment_plan_offer",
+      "best_net_per_acct_inr": 4818.0
+    },
+    "first_time_missed": {
+      "n": 1302,
+      "avg_balance_inr": 41776,
+      "base_cure_pct": 61.0,
+      "treatments": {
+        "digital_nudge": {
+          "cost_inr": 12,
+          "cure_lift_pp": 3.0,
+          "avoided_loss_per_acct_inr": 379.0,
+          "net_value_per_acct_inr": 367.0
+        },
+        "agent_call": {
+          "cost_inr": 180,
+          "cure_lift_pp": 9.0,
+          "avoided_loss_per_acct_inr": 1137.0,
+          "net_value_per_acct_inr": 957.0
+        },
+        "payment_plan_offer": {
+          "cost_inr": 320,
+          "cure_lift_pp": 14.0,
+          "avoided_loss_per_acct_inr": 1768.6,
+          "net_value_per_acct_inr": 1448.6
+        },
+        "line_freeze_plus_call": {
+          "cost_inr": 210,
+          "cure_lift_pp": 11.0,
+          "avoided_loss_per_acct_inr": 1389.6,
+          "net_value_per_acct_inr": 1179.6
+        }
+      },
+      "best_treatment": "payment_plan_offer",
+      "best_net_per_acct_inr": 1448.6
+    },
+    "repeat_delinquent": {
+      "n": 887,
+      "avg_balance_inr": 69677,
+      "base_cure_pct": 28.999999999999996,
+      "treatments": {
+        "digital_nudge": {
+          "cost_inr": 12,
+          "cure_lift_pp": 1.0,
+          "avoided_loss_per_acct_inr": 210.7,
+          "net_value_per_acct_inr": 198.7
+        },
+        "agent_call": {
+          "cost_inr": 180,
+          "cure_lift_pp": 9.0,
+          "avoided_loss_per_acct_inr": 1896.3,
+          "net_value_per_acct_inr": 1716.3
+        },
+        "payment_plan_offer": {
+          "cost_inr": 320,
+          "cure_lift_pp": 14.0,
+          "avoided_loss_per_acct_inr": 2949.8,
+          "net_value_per_acct_inr": 2629.8
+        },
+        "line_freeze_plus_call": {
+          "cost_inr": 210,
+          "cure_lift_pp": 11.0,
+          "avoided_loss_per_acct_inr": 2317.7,
+          "net_value_per_acct_inr": 2107.7
+        }
+      },
+      "best_treatment": "payment_plan_offer",
+      "best_net_per_acct_inr": 2629.8
+    }
+  },
+  "segmented_net_value_inr": 10018228,
+  "call_all_net_value_inr": 5625515,
+  "uplift_vs_call_all_inr": 4392713,
+  "uplift_pct": 78.09
+}

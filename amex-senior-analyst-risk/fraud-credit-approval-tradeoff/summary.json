@@ -1,0 +1,49 @@
+{
+  "n_applicants": 12000,
+  "policies": [
+    {
+      "policy": "pd_cutoff_0.20",
+      "approval_rate_pct": 47.97,
+      "total_ev_inr": 8966450,
+      "avg_ev_approved_inr": 1557.8,
+      "bad_rate_proxy_pct": 19.2,
+      "good_declined": 0
+    },
+    {
+      "policy": "pd_cutoff_0.30",
+      "approval_rate_pct": 71.48,
+      "total_ev_inr": 11866000,
+      "avg_ev_approved_inr": 1383.3,
+      "bad_rate_proxy_pct": 24.12,
+      "good_declined": 0
+    },
+    {
+      "policy": "joint_pd_0.25_fraud_0.08",
+      "approval_rate_pct": 36.49,
+      "total_ev_inr": 7187563,
+      "avg_ev_approved_inr": 1641.4,
+      "bad_rate_proxy_pct": 16.89,
+      "good_declined": 0
+    },
+    {
+      "policy": "ev_positive",
+      "approval_rate_pct": 90.82,
+      "total_ev_inr": 14325309,
+      "avg_ev_approved_inr": 1314.5,
+      "bad_rate_proxy_pct": 29.79,
+      "good_declined": 0
+    },
+    {
+      "policy": "ev_positive_fraud_cap_0.12",
+      "approval_rate_pct": 68.65,
+      "total_ev_inr": 11595299,
+      "avg_ev_approved_inr": 1407.5,
+      "bad_rate_proxy_pct": 25.68,
+      "good_declined": 0
+    }
+  ],
+  "marginal_band_n": 1015,
+  "marginal_band_avg_ev_inr": 1263.1,
+  "marginal_band_positive_ev_share_pct": 97.83,
+  "fraud_only_declines_ev_positive": 4505
+}
