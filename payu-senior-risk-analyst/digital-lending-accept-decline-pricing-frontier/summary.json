@@ -1,0 +1,149 @@
+{
+  "simulated": true,
+  "seed": 20270101,
+  "applicants": 60000,
+  "bad_rate_bound": 0.045,
+  "frontier_flat_pricing": [
+    {
+      "cutoff": 600,
+      "approval_rate": 0.91,
+      "approved_bad_rate": 0.0562,
+      "expected_profit_per_applicant_inr": 891.3,
+      "profit_per_approved_inr": 979.4,
+      "approved_accounts": 54602
+    },
+    {
+      "cutoff": 620,
+      "approval_rate": 0.8525,
+      "approved_bad_rate": 0.0498,
+      "expected_profit_per_applicant_inr": 1005.1,
+      "profit_per_approved_inr": 1179.1,
+      "approved_accounts": 51147
+    },
+    {
+      "cutoff": 640,
+      "approval_rate": 0.7715,
+      "approved_bad_rate": 0.0429,
+      "expected_profit_per_applicant_inr": 1065.0,
+      "profit_per_approved_inr": 1380.4,
+      "approved_accounts": 46290
+    },
+    {
+      "cutoff": 660,
+      "approval_rate": 0.6705,
+      "approved_bad_rate": 0.0371,
+      "expected_profit_per_applicant_inr": 1043.0,
+      "profit_per_approved_inr": 1555.6,
+      "approved_accounts": 40230
+    },
+    {
+      "cutoff": 680,
+      "approval_rate": 0.5564,
+      "approved_bad_rate": 0.0295,
+      "expected_profit_per_applicant_inr": 996.3,
+      "profit_per_approved_inr": 1790.6,
+      "approved_accounts": 33384
+    },
+    {
+      "cutoff": 700,
+      "approval_rate": 0.436,
+      "approved_bad_rate": 0.0237,
+      "expected_profit_per_applicant_inr": 849.3,
+      "profit_per_approved_inr": 1947.7,
+      "approved_accounts": 26163
+    },
+    {
+      "cutoff": 720,
+      "approval_rate": 0.3183,
+      "approved_bad_rate": 0.0184,
+      "expected_profit_per_applicant_inr": 669.6,
+      "profit_per_approved_inr": 2103.4,
+      "approved_accounts": 19099
+    }
+  ],
+  "best_flat_policy": {
+    "cutoff": 640,
+    "approval_rate": 0.7715,
+    "approved_bad_rate": 0.0429,
+    "expected_profit_per_applicant_inr": 1065.0,
+    "profit_per_approved_inr": 1380.4,
+    "approved_accounts": 46290
+  },
+  "priced_marginal_band_policy": {
+    "cutoff": 640,
+    "approval_rate": 0.8842,
+    "approved_bad_rate": 0.0529,
+    "expected_profit_per_applicant_inr": 1134.9,
+    "profit_per_approved_inr": 1283.6,
+    "approved_accounts": 53050
+  },
+  "priced_frontier": [
+    {
+      "cutoff": 620,
+      "approval_rate": 0.933,
+      "approved_bad_rate": 0.0593,
+      "expected_profit_per_applicant_inr": 993.6,
+      "profit_per_approved_inr": 1065.0,
+      "approved_accounts": 55978
+    },
+    {
+      "cutoff": 640,
+      "approval_rate": 0.8842,
+      "approved_bad_rate": 0.0529,
+      "expected_profit_per_applicant_inr": 1134.9,
+      "profit_per_approved_inr": 1283.6,
+      "approved_accounts": 53050
+    },
+    {
+      "cutoff": 660,
+      "approval_rate": 0.8152,
+      "approved_bad_rate": 0.0464,
+      "expected_profit_per_applicant_inr": 1217.2,
+      "profit_per_approved_inr": 1493.1,
+      "approved_accounts": 48911
+    },
+    {
+      "cutoff": 680,
+      "approval_rate": 0.7247,
+      "approved_bad_rate": 0.0398,
+      "expected_profit_per_applicant_inr": 1243.6,
+      "profit_per_approved_inr": 1716.0,
+      "approved_accounts": 43483
+    },
+    {
+      "cutoff": 700,
+      "approval_rate": 0.6166,
+      "approved_bad_rate": 0.0328,
+      "expected_profit_per_applicant_inr": 1181.2,
+      "profit_per_approved_inr": 1915.9,
+      "approved_accounts": 36993
+    }
+  ],
+  "best_priced_feasible_policy": {
+    "cutoff": 680,
+    "approval_rate": 0.7247,
+    "approved_bad_rate": 0.0398,
+    "expected_profit_per_applicant_inr": 1243.6,
+    "profit_per_approved_inr": 1716.0,
+    "approved_accounts": 43483
+  },
+  "marginal_band": {
+    "accounts": 6760,
+    "bad_rate": 0.1217,
+    "profit_per_account_priced_reduced_ticket_inr": 620.5
+  },
+  "segment_cutoffs": {
+    "thin_file": {
+      "lowest_cutoff_within_bound": 700,
+      "bad_rate_at_that_cutoff": 0.0414,
+      "approval_rate_at_that_cutoff": 0.2939
+    },
+    "thick_file": {
+      "lowest_cutoff_within_bound": 600,
+      "bad_rate_at_that_cutoff": 0.0434,
+      "approval_rate_at_that_cutoff": 0.9377
+    }
+  },
+  "approval_gain_pp_from_pricing": 11.27,
+  "profit_gain_per_applicant_inr": 69.9
+}

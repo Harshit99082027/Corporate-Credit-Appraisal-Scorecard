@@ -1,0 +1,51 @@
+{
+  "simulated": true,
+  "seed": 20270103,
+  "applicants": 50000,
+  "foir_cap": 0.5,
+  "normal_times": {
+    "score_only": {
+      "approval_rate": 0.8112,
+      "avg_line_approved_inr": 67282,
+      "share_approved_foir_over_60pct": 0.1812,
+      "expected_loss_per_applicant_inr": 1315.4,
+      "expected_profit_per_applicant_inr": 661.0,
+      "modelled_bad_rate_approved": 0.0502
+    },
+    "foir_capped": {
+      "approval_rate": 0.7221,
+      "avg_line_approved_inr": 60487,
+      "share_approved_foir_over_60pct": 0.0084,
+      "expected_loss_per_applicant_inr": 452.9,
+      "expected_profit_per_applicant_inr": 1085.7,
+      "modelled_bad_rate_approved": 0.0298
+    }
+  },
+  "macro_stress_income_shock": {
+    "salaried_pct": -5,
+    "gig_self_employed_pct": -18,
+    "score_only": {
+      "approval_rate": 0.8112,
+      "avg_line_approved_inr": 67282,
+      "share_approved_foir_over_60pct": 0.2276,
+      "expected_loss_per_applicant_inr": 1676.2,
+      "expected_profit_per_applicant_inr": 300.0,
+      "modelled_bad_rate_approved": 0.0591
+    },
+    "foir_capped": {
+      "approval_rate": 0.7221,
+      "avg_line_approved_inr": 60487,
+      "share_approved_foir_over_60pct": 0.0529,
+      "expected_loss_per_applicant_inr": 479.5,
+      "expected_profit_per_applicant_inr": 1057.2,
+      "modelled_bad_rate_approved": 0.0314
+    }
+  },
+  "stress_expected_loss_cut_pct": 71.4,
+  "approval_cost_pp": 8.91,
+  "hidden_overstretch_share_of_score_only_approvals": 0.055,
+  "stated_income_inflation_median_pct": {
+    "salaried": 4.0,
+    "gig_self_employed": 18.5
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "simulated": true,
+  "seed": 20270102,
+  "vintages": 12,
+  "vintage_channel_cells": 36,
+  "mob2_30plus_vs_mob6_90plus_correlation": 0.975,
+  "mob6_90plus_prediction_mape_from_mob2": 0.087,
+  "early_warning_lead_months": 4,
+  "trigger_mob2_30plus_rate": 0.034,
+  "flagged_vintage_channels": [
+    "V8-affiliate",
+    "V9-affiliate",
+    "V10-affiliate",
+    "V11-affiliate",
+    "V12-affiliate"
+  ],
+  "affiliate_dpd30_mob2_early_mean": 0.0328,
+  "affiliate_dpd30_mob2_late_mean": 0.0768,
+  "worst_cell": {
+    "vintage": 12,
+    "channel": "affiliate",
+    "dpd90_mob6": 0.0649,
+    "roll_30_60": 0.578
+  },
+  "corrective_tightening": {
+    "approval_cut_pct": 15,
+    "declined_slice_share_of_expected_90plus_loss_pct": 55,
+    "loss_avoided_inr": 6478673,
+    "margin_forgone_inr": 4607329,
+    "net_saved_inr": 1871344
+  }
+}
