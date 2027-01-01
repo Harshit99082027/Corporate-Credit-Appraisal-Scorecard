@@ -1,0 +1,13 @@
+{
+  "companies": 12,
+  "total_blended_usd_m": 5967.7,
+  "total_downside_usd_m": 3808.3,
+  "downside_haircut_pct": 36.2,
+  "median_valuation_spread_pct": 24.4,
+  "max_valuation_spread_pct": 69.7,
+  "loans_above_60_downside_ltv": 4,
+  "loans_above_75_downside_ltv": 0,
+  "median_ltv_blended_pct": 34.9,
+  "median_ltv_downside_pct": 55.0,
+  "total_loan_usd_m": 2139.5
+}

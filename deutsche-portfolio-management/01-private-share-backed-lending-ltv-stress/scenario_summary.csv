@@ -1,0 +1,4 @@
+scenario,breaches,breach_loan_usd_m,topup_usd_m,median_ltv_pct,max_ltv_pct
+Base,0,0.0,0.0,48.9,59.7
+Adverse,5,77.5,3.9,63.6,79.2
+Severe,35,746.6,138.2,83.8,108.0

@@ -1,0 +1,36 @@
+{
+  "loans": 48,
+  "total_loan_usd_m": 1023.0,
+  "private_share_loans": 29,
+  "private_share_loan_usd_m": 617.7,
+  "median_ltv_pct": 48.9,
+  "loans_above_65_ltv": 0,
+  "concentrated_above_70pct": 19,
+  "scenarios": [
+    {
+      "scenario": "Base",
+      "breaches": 0,
+      "breach_loan_usd_m": 0.0,
+      "topup_usd_m": 0.0,
+      "median_ltv_pct": 48.9,
+      "max_ltv_pct": 59.7
+    },
+    {
+      "scenario": "Adverse",
+      "breaches": 5,
+      "breach_loan_usd_m": 77.5,
+      "topup_usd_m": 3.9,
+      "median_ltv_pct": 63.6,
+      "max_ltv_pct": 79.2
+    },
+    {
+      "scenario": "Severe",
+      "breaches": 35,
+      "breach_loan_usd_m": 746.6,
+      "topup_usd_m": 138.2,
+      "median_ltv_pct": 83.8,
+      "max_ltv_pct": 108.0
+    }
+  ],
+  "severe_private_breaches": 27
+}

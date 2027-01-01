@@ -1,0 +1,19 @@
+{
+  "borrowers": 36,
+  "quarters": 8,
+  "observations": 288,
+  "latest_breaches": 7,
+  "latest_watchlist": 4,
+  "latest_pass": 25,
+  "watchlist_or_breach_loan_usd_m": 307.9,
+  "total_loan_usd_m": 873.3,
+  "projected_breach_next_q": 1,
+  "binding_counts": {
+    "Leverage": 6,
+    "DSCR": 2,
+    "Interest cover": 2,
+    "Liquidity": 1
+  },
+  "median_min_headroom_pct": 33.5,
+  "deteriorating_3q": 6
+}
