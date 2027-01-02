@@ -1,0 +1,28 @@
+{
+  "simulated": true,
+  "controls": 240,
+  "tests": 960,
+  "failed_tests": 205,
+  "overall_failure_rate_pct": 21.35,
+  "grades": {
+    "deficiency": 113,
+    "effective": 97,
+    "significant deficiency": 26,
+    "material weakness proxy": 4
+  },
+  "family_failure_rate_pct": {
+    "payments": 19.79,
+    "onboarding": 22.92,
+    "access": 20.83,
+    "reconciliation": 21.35,
+    "reporting": 21.88
+  },
+  "worst_family": "onboarding",
+  "manual_controls": 120,
+  "manual_failure_rate_pct": 27.5,
+  "automated_failure_rate_pct": 15.21,
+  "top20_risk_weighted_share_pct": 29.28,
+  "expected_failures_before": 207.0,
+  "expected_failures_after_automation": 153.2,
+  "expected_failure_reduction_pct": 25.98
+}

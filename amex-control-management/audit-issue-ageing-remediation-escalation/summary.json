@@ -1,0 +1,22 @@
+{
+  "simulated": true,
+  "issues": 360,
+  "open_at_snapshot": 61,
+  "overdue_open": 31,
+  "overdue_share_of_open_pct": 50.82,
+  "ageing_buckets": {
+    "over 90": 11,
+    "31-90": 13,
+    "1-30": 7
+  },
+  "high_severity_open": 24,
+  "high_severity_overdue": 16,
+  "high_overdue_share_of_overdue_pct": 51.61,
+  "worst_team_high_overdue": "vendor mgmt",
+  "worst_team_high_overdue_count": 4,
+  "repeat_finding_rate_pct": 20.28,
+  "repeat_share_of_overdue_pct": 32.26,
+  "escalated_high_over_30d": 12,
+  "assumed_closed_after_escalation": 7,
+  "overdue_after_escalation": 24
+}
